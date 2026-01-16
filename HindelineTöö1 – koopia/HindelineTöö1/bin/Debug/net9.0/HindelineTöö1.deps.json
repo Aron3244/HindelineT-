@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "HindelineTöö1/1.0.0": {
+        "runtime": {
+          "HindelineTöö1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HindelineTöö1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
